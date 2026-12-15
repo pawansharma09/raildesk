@@ -1,5 +1,5 @@
-export const PRIMARY_MODEL = 'gemini-4-hydrogen';
-export const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
+export const PRIMARY_MODEL = 'gemini-3.5-flash-lite';
+export const FALLBACK_MODEL = 'gemini-4-hydrogen';
 
 const GEMINI_BASE_URL = 'https://generativelanguage.googleapis.com/v1beta/models';
 
